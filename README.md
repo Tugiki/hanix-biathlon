@@ -2,7 +2,7 @@
 
 **OldCase Studios** · Tek oyunculu, çevrimdışı, uçan araç yarışı
 
-![Hanix](Assets/Hanix.png)
+![Hanix: Biathlon](Media/Feature.png)
 
 32 araç, 5 bölge ve 15 pist. Her bölgedeki ilk iki yarış sprint, üçüncüsü iki turlu bir final. Birinci gelerek sıradaki yarışı aç. Yarış kredileriyle araç alabilir ve 3. seviyeye kadar geliştirebilirsin.
 
@@ -16,6 +16,10 @@
 | Duraklat | Esc | Sağ üstteki duraklatma düğmesi |
 
 **Ses ve gizlilik** için girişte veya garajda Ayarlar'ı aç. Yarış sırasında mola menüsünden ses ayarlarına ulaşabilirsin.
+
+![Metropol](Media/Run1.png)
+
+[Kızıl Krater](Media/Run7.png) · [Yörünge](Media/Run13.png)
 
 ## Proje
 
@@ -34,3 +38,4 @@ Müzik üreticisi Tools/score.cjs, proje kökünden Node.js ile çalıştırıld
 [Privacy policy / Gizlilik politikası](PRIVACY.md) · [Destek](mailto:oldcasestudios@gmail.com)
 
 Bu depo herkese açıktır. Ayrı bir açık kaynak veya ticari kullanım lisansı verilmemiştir. Unity bileşenleri kendi lisanslarına tabidir.
+
